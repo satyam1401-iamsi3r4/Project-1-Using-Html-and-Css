@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: sans-serif;
+  line-height: 1.5;
+}
+
+
+#main{
+    height: 100%;
+    width: 100%;
+    /* background-color: grey; */
+}
+
+#nav{
+    height: 80px;
+    width: 100%;
+    /* background-color: rgb(0, 255, 38); */
+    justify-content: flex-end;
+    align-items: center;
+    gap: 30px;
+    padding: 0 30px;
+    display: flex;
+
+}
+#nav h4{
+    font-size: 20px;
+    font-weight: 600;
+
+}
+
+#nav i{
+    background-color: black;
+    color: white;
+    font-size: 20px;
+    border-radius: 50%;
+    font-weight: 500;
+    
+}
+
+#center{
+    width: 100%;
+    /* background-color: blue; */
+    padding: 40px 80px;
+}
+#center h1{
+    font-size: 80px;
+    font-weight: 500;
+    line-height: 90px;
+}
+#centerin{
+    width: 100%;
+    /* background-color: blue; */
+    margin-top: 50px;
+    padding: 40px 80px;
+    display: flex;
+    justify-content: space-between;
+}
+#centerin p{
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 32px;
+}
+
+#right{
+    width: 20%;
+}
+.elem{
+    /* background-color: yellow; */
+    margin 5px;
+    padding: 20px 0;
+    border-top: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.elem a{
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.elem i{
+    font-size: 25px;
+    font-weight: 500;
+    opacity: 0;
+
+}
+.elem:hover i{
+    opacity: 1;
+    background-color: white;
+}
+.elem:hover a{
+    text-decoration: underline;
+}
+
+#bottom{
+    height: 40%;
+    width: 100%;
+    background-image: url(https://media.istockphoto.com/id/2148817616/photo/portrait-of-her-she-nice-well-dressed-attractive-lovely-luxury-pretty-cheerful-girl-holding.jpg?s=1024x1024&w=is&k=20&c=-iup7jgJYwVapDJUJr17lx50aI4WKFxlH2fZu7-TqXk=);
+    background-size: cover;
+    background-position: 0 20%;
+}
+
